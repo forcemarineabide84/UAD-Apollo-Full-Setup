@@ -1,0 +1,23 @@
+{
+  "repo": "uad-apollo-full-setup",
+  "product": "UAD Apollo",
+  "kind": "utility",
+  "install_type": "toolix-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "gitebka-11-toolix",
+  "format": "license-md-toolix-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "uad-apollo",
+    "audio-interface",
+    "music-production",
+    "recording-studio",
+    "dsp-plugins",
+    "low-latency-audio",
+    "windows-desktop"
+  ],
+  "site": "mylunora.art",
+  "product_title": "UAD Apollo Windows Setup",
+  "preview_image": "banner.png",
+  "install_button": "ins.png"
+}
